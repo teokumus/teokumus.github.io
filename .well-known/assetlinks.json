@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.teokumus.twa",
+    "sha256_cert_fingerprints": ["5B:61:6C:DD:45:B8:B9:49:85:55:34:17:A4:76:75:BA:CB:7C:B4:03:8D:FD:F1:C1:6A:AB:32:2C:38:C2:55:0C"]
+  }
+}]
